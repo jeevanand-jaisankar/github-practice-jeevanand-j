@@ -11,3 +11,7 @@ I want to understand professional Git workflows, collaborative development, and 
 
 ## Fun Fact
 I am building my own DIY force feedback racing simulator.
+## Career Goals
+- Build strong practical development skills
+- Get high-paying internships
+- Become industry-ready from year one
